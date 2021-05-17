@@ -121,7 +121,6 @@ crashlytics-build.properties
 fabric.properties
 
 # VS Code
-.vscode/
 
 # DS Store files
 *.DS_Store
@@ -134,3 +133,5 @@ pip-wheel-metadata/
 
 # jupyter notebook files
 *.ipynb
+config.bat
+node_modules
